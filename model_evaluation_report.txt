@@ -1,0 +1,16 @@
+Smart Waste Classifier Model Evaluation
+Dataset: dataset (~23,000 images)
+Model: MobileNetV2
+Validation Loss: 1.1211
+Validation Accuracy: 79.01%
+
+Classification Report:
+               precision    recall  f1-score   support
+
+biodegradable       0.92      0.91      0.91      2513
+    hazardous       0.30      0.67      0.42       409
+   recyclable       0.86      0.67      0.75      1999
+
+     accuracy                           0.79      4921
+    macro avg       0.70      0.75      0.70      4921
+ weighted avg       0.85      0.79      0.81      4921
